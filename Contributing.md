@@ -1,5 +1,5 @@
 ## Defines:
-1. Desired code practices;
+1. [Desired-best-code-practices](https://github.com/rbagrov/net-pytest/wiki/Desired-best-code-practices)
 1. Release schedule and process;
 1. How new features are be elected - BDFL team;
 1. How project decisions are made;
