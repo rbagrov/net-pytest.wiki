@@ -12,6 +12,7 @@ This wiki is the main source of documentation for developers working with (or co
 * [Start](https://github.com/rbagrov/net-pytest/wiki)
 * * [Contributing](https://github.com/rbagrov/net-pytest/wiki/Contributing)
 * * * [Desired-best-code-practices](https://github.com/rbagrov/net-pytest/wiki/Desired-best-code-practices)
+* * * [Release-schedule-and-process](https://github.com/rbagrov/net-pytest/wiki/Release-schedule-and-process)
 * [Features](https://github.com/rbagrov/net-pytest/wiki/Features)
 
 ## What is net-pytest
