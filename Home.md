@@ -9,6 +9,10 @@ This wiki is the main source of documentation for developers working with (or co
 
 ## Wiki quick navigation
 ***
+* [Start](https://github.com/rbagrov/net-pytest/wiki)
+* * [Contributing](https://github.com/rbagrov/net-pytest/wiki/Contributing)
+* * * [Desired-best-code-practices](https://github.com/rbagrov/net-pytest/wiki/Desired-best-code-practices)
+* [Features](https://github.com/rbagrov/net-pytest/wiki/Features)
 
 ## What is net-pytest
 ***
